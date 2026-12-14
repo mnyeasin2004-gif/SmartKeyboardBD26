@@ -38,3 +38,4 @@ jobs:
           name: SmartKeyboard-11.2-DEBUG-VERIFY
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+          
